@@ -1,1 +1,1 @@
-console.log("Mi Web cargada correctamente");
+console.log("Mi Web actualizada desde GitHub");
